@@ -1,38 +1,39 @@
 # The World!
 
-## Firebase deployment [link](https://world-8fde8.web.app/)
+An Angular app for exploring every country in the world: browse, search, filter by region, and open a details page for each country.
 
-## Netlify Deployment demo :tv:  [link](https://magenta-longma-b88b8c.netlify.app/)
+## Features
 
-## Solution :bulb:
+- Browse all countries as cards with flag, population, region, and capital
+- Search for a country by name
+- Filter countries by region
+- Country details page with a Google Maps link
+- Border countries carousel, so you can jump to neighbouring countries
+- Dark mode toggle
+- Not-found page for unknown routes
 
-We came up with the idea of collecting information about Palestinian cities and villages, the Palestinian heritage, and the most famous industries and crops that these cities are famous for, and this is in the context of preserving the Palestinian history that the occupier is trying to steal and overturning the facts.
+## User stories
 
----------------
-## User Story  :books: 
-> User
-* As a user, I can see all the countries of the world and information about them.
-* As a user, I can filter the countries by region.
-* As a user, I can search for a specific country and open the location on the map.
-* As a user, I can find border countries of a specific country.
+- As a user, I can see all the countries of the world and information about them.
+- As a user, I can filter the countries by region.
+- As a user, I can search for a specific country and open its location on the map.
+- As a user, I can find the border countries of a specific country.
 
---------------------------
-## User journey  :open_book:
-The user will enter the site and will see all world countries and can search about the specific country through the search bar, and filter the countries by region through the filter bar, and he can click on any country, and see more information about it, and see the border countries around it.
+## Tech stack
 
-------
-## Technologies 💻:-
-* Angular.
-* Ant design,
-* PrimeNG.
+Angular 13 · TypeScript · RxJS · PrimeNG · PrimeIcons · REST Countries API · Firebase Hosting
 
------------
-## How to Launch App Locally
- * clone this repo by typing this command in the terminal:
- ```https://github.com/reemsh2000/The-World.git```
-* Run `npm i` to install the packages for the app in general.
-* Run `npm start`.
-------------------
-By:
-* [Reem Shamia](https://github.com/reemsh2000)
+## Run locally
 
+```bash
+git clone https://github.com/reemsh2000/The-World.git
+cd The-World
+npm install
+npm start
+```
+
+> Note: the app was built on REST Countries v3.1, which has since been retired. A migration to the v5 API is planned.
+
+---
+
+By [Reem Shamia](https://www.linkedin.com/in/reem-shamia/)
