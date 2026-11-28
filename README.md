@@ -2,6 +2,8 @@
 
 An Angular app for exploring every country in the world: browse, search, filter by region, and open a details page for each country.
 
+**Live demo:** [reemsh2000.github.io/The-World](https://reemsh2000.github.io/The-World/)
+
 ## Features
 
 - Browse all countries as cards with flag, population, region, and capital
@@ -21,7 +23,7 @@ An Angular app for exploring every country in the world: browse, search, filter 
 
 ## Tech stack
 
-Angular 13 · TypeScript · RxJS · PrimeNG · PrimeIcons · REST Countries API · Firebase Hosting
+Angular 13 · TypeScript · RxJS · PrimeNG · PrimeIcons · GitHub Pages (GitHub Actions)
 
 ## Run locally
 
@@ -32,7 +34,15 @@ npm install
 npm start
 ```
 
-> Note: the app was built on REST Countries v3.1, which has since been retired. A migration to the v5 API is planned.
+## Data
+
+Country data ships with the app in `src/assets/countries.json`, so it works without an external API. It was built from open datasets:
+
+- Countries, capitals, regions, and borders: [mledoze/countries](https://github.com/mledoze/countries) (ODbL)
+- Population: World Bank, via [datasets/population](https://github.com/datasets/population)
+- Time zones: [countries-and-timezones](https://github.com/manuelmhtr/countries-and-timezones)
+- First day of the week: [Unicode CLDR](https://github.com/unicode-org/cldr-json)
+- Flags: [flagcdn.com](https://flagcdn.com)
 
 ---
 
